@@ -2,7 +2,7 @@
 <html>
 <head>
     <title>Daftar Fakultas - Telkom University</title>
-    <style>
+    <!-- <style>
         table {
             border-collapse: collapse;
             width: 50%;
@@ -15,7 +15,7 @@
         th {
             background-color: #f2f2f2;
         }
-    </style>
+    </style> -->
 </head>
 <body>
     <h2>Daftar Fakultas - Telkom University</h2>
